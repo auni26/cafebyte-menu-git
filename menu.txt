@@ -9,3 +9,7 @@ Drinks menu:
 - Iced lemon tea
 - kopi O
 - milo Ais
+
+Dessert menu:
+- Brownies
+- Cheese Tart
