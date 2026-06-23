@@ -4,3 +4,8 @@ cafeByte menu
 - Nasi lemak
 - sandwich tuna
 - mee goreng 
+
+Drinks menu:
+- Iced lemon tea
+- kopi O
+- milo Ais
