@@ -1,0 +1,6 @@
+cafeByte menu
+
+- main menu:
+- Nasi lemak
+- sandwich tuna
+- mee goreng 
